@@ -1,13 +1,10 @@
-import { lazy, Suspense } from 'react'
 import { motion } from 'framer-motion'
 import { ArrowDown, ArrowRight, Download, Github, Linkedin } from 'lucide-react'
 import { PROFILE } from '../../data/profile'
 import { useCountUp } from '../../hooks/useCountUp'
-import { useIsLowPowerDevice, useReducedMotion, useWebGLSupport } from '../../hooks/useReducedMotion'
+import { useReducedMotion } from '../../hooks/useReducedMotion'
 import { MagneticButton } from '../ui/MagneticButton'
-import { IntelligenceCoreFallback } from '../hero/IntelligenceCoreFallback'
-
-const IntelligenceCoreCanvas = lazy(() => import('../hero/IntelligenceCoreCanvas'))
+import { ExoticHeroVisual } from '../hero/ExoticHeroVisual'
 
 function MetricCard({
   value,
@@ -46,9 +43,6 @@ function MetricCard({
 
 export function Hero({ onOpenResume }: { onOpenResume: () => void }) {
   const reduced = useReducedMotion()
-  const webgl = useWebGLSupport()
-  const lowPower = useIsLowPowerDevice()
-  const show3D = webgl && !reduced && !lowPower
 
   return (
     <section
@@ -143,20 +137,14 @@ export function Hero({ onOpenResume }: { onOpenResume: () => void }) {
             </div>
           </motion.div>
 
-          {/* Right Interactive 3D Core Visualization */}
+          {/* Right Interactive Phase-Space Observatory */}
           <motion.div
             initial={reduced ? undefined : { opacity: 0, scale: 0.96 }}
             animate={reduced ? undefined : { opacity: 1, scale: 1 }}
             transition={{ duration: 0.75, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-            className="h-[320px] min-w-0 w-full sm:h-[400px] lg:col-span-5 lg:h-[440px]"
+            className="h-[360px] min-w-0 w-full sm:h-[410px] lg:col-span-5 lg:h-[450px]"
           >
-            {show3D ? (
-              <Suspense fallback={<IntelligenceCoreFallback />}>
-                <IntelligenceCoreCanvas />
-              </Suspense>
-            ) : (
-              <IntelligenceCoreFallback />
-            )}
+            <ExoticHeroVisual />
           </motion.div>
         </div>
 

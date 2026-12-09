@@ -61,7 +61,7 @@ export function Navbar({ onOpenResume }: NavbarProps) {
             : 'border-white/[0.08] bg-[#09090D]/65 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.75)]'
         }`}
       >
-        {/* Left: Original VN. Monogram */}
+        {/* Left: Original VARUN. Brand Mark */}
         <button
           type="button"
           onClick={() => handleNavClick('home')}
@@ -71,23 +71,17 @@ export function Navbar({ onOpenResume }: NavbarProps) {
           <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-white/[0.12] bg-[#101014] shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]">
             <svg viewBox="0 0 32 32" className="h-5 w-5" fill="none" aria-hidden="true">
               <path
-                d="M6.5 9.5L12 22.5L17.5 9.5"
+                d="M7.5 9L16 23L24.5 9"
                 stroke="#F5F5F7"
-                strokeWidth="2.3"
+                strokeWidth="2.6"
                 strokeLinecap="round"
                 strokeLinejoin="round"
               />
-              <path
-                d="M19.5 22.5V9.5L26 22.5V9.5"
-                stroke="#22D3EE"
-                strokeWidth="2.3"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
+              <circle cx="16" cy="23" r="2.1" fill="#22D3EE" />
             </svg>
           </span>
           <span className="font-display text-base font-bold tracking-tight text-[#F5F5F7]">
-            VN<span className="text-[#22D3EE]">.</span>
+            VARUN<span className="text-[#22D3EE]">.</span>
           </span>
         </button>
 

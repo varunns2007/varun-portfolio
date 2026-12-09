@@ -49,7 +49,7 @@ export interface ProfileConfig {
 export const PROFILE: ProfileConfig = {
   fullName: 'Varun N S',
   brand: 'VARUN N S.',
-  monogram: 'VN.',
+  monogram: 'VARUN.',
   degree: 'B.E. Computer Science and Engineering (Artificial Intelligence & Machine Learning)',
   college: 'Sri Eshwar College of Engineering, Coimbatore',
   academicPeriod: '2025–2029',
